@@ -36,9 +36,10 @@ Next, one needs to enter the number of iterations to be performed.
 ```julia
 200
 ```
-Finally, one needs to enter a constant learning rate to be used.  
+Finally, one needs to enter a constant learning rate and momentum rate to be used.  
 ```julia
 1.15
+0.5
 ```
 After computation, the user will be prompted to test out the algorithm manually. For this the number of tests to be performed is to be entered followed by the input value of each test.  
 ```julia
@@ -48,8 +49,7 @@ After computation, the user will be prompted to test out the algorithm manually.
 A prototype has been written in the file `try` which can be directly used as  
 ```shell
 julia ann.jl < try
-```
+```  
+The output in the prototype is one-hot encoded.
 *    ### Momentum optimiser  
-> Work in progress
-*    ### ADAM optimiser  
-> WORK IN PROGRESS  
+This is to be adjusted using the momentum rate as mentioned above.
